@@ -213,29 +213,29 @@ Performance is recorded under the Guild standard Layer 1 compression-comparison 
 ### Firmament Detail
 
 
-| Category | Metric | Value | Notes |
-| :--- | :--- | :--- | :--- |
-| **Ship Dimensions** | Minimum length | **1,450 m** | Midpoint of 900–2000 m |
-| | Estimated outer diameter | **~66.0 m** | Scaled from Atlas (62.0 m + 4 m) |
-| | Effective usable internal volume | **~370,000 m³** | Atlas (277,500 m³) × 1.33 |
-| **Mass** | Dry mass | **~76 kt** | Derived from ring mass + non-ring |
-| | Baseline wet mass | **~76.3 kt** | Plus people + stores + cargo |
-| **Power** | Battery bank | **80 MWh** | 0.1 MWh/ring × 800 rings |
-| | Battery mass | **~229 t** | 2.86 t/MWh × 80 MWh |
-| **Consumables** | Water reserve | **240 t** | 0.8 t/crew × 300 crew |
-| | Uranium feedstock | **240 t** | Atlas (180 t) × 1.33 |
-| **VTOL** | VTOL complement | **30** | 1 VTOL per 10 crew |
-| | VTOL dry mass | **120 t total** | 4 t per VTOL |
-| **ISCD Geometry** | Coil length | **152 m** | Estimated from ring count scaling |
-| | Ring count | **800** | Estimated from size scaling |
-| | Rmax (ISCD radius) | 20.05 m | Derived from brick circumference |
-| | Rmin | **19.40 m** | Rmax - brick net stroke (0.65 m) |
-| | Ringframe/Struts thickness | +0.3 m | Canvas Section 4 |
-| | Crawl space (radial) | +2 m | Thermal Management Lading |
-| | Hull thickness | **+10.65 m** | Derived (33.0 m - 22.35 m) |
-| | **Total radius (center → exterior)** | **33.0 m** | Matches Firmament outer radius (66.0 m / 2) |
-| **Compression** | TCR_stage | **0.9675** | Rmin/Rmax |
-| | Compression factor | **8.33e10×** | 1/TCR_total (TCR_total ≈ 1.2e-11) |
+| Category            | Metric                               | Value           | Notes                                       |
+| :------------------ | :----------------------------------- | :-------------- | :------------------------------------------ |
+| **Ship Dimensions** | Minimum length                       | **1,450 m**     | Midpoint of 900–2000 m                      |
+|                     | Estimated outer diameter             | **~66.0 m**     | Scaled from Atlas (62.0 m + 4 m)            |
+|                     | Effective usable internal volume     | **~370,000 m³** | Atlas (277,500 m³) × 1.33                   |
+| **Mass**            | Dry mass                             | **~76 kt**      | Derived from ring mass + non-ring           |
+|                     | Baseline wet mass                    | **~76.3 kt**    | Plus people + stores + cargo                |
+| **Power**           | Battery bank                         | **80 MWh**      | 0.1 MWh/ring × 800 rings                    |
+|                     | Battery mass                         | **~229 t**      | 2.86 t/MWh × 80 MWh                         |
+| **Consumables**     | Water reserve                        | **240 t**       | 0.8 t/crew × 300 crew                       |
+|                     | Uranium feedstock                    | **240 t**       | Atlas (180 t) × 1.33                        |
+| **VTOL**            | VTOL complement                      | **30**          | 1 VTOL per 10 crew                          |
+|                     | VTOL dry mass                        | **120 t total** | 4 t per VTOL                                |
+| **ISCD Geometry**   | Coil length                          | **152 m**       | Estimated from ring count scaling           |
+|                     | Ring count                           | **800**         | Estimated from size scaling                 |
+|                     | Rmax (ISCD radius)                   | 20.05 m         | Derived from brick circumference            |
+|                     | Rmin                                 | **19.43 m**     | Rmax - brick net stroke (0.62 m)            |
+|                     | Ringframe/Struts thickness           | +0.3 m          | Canvas Section 4                            |
+|                     | Crawl space (radial)                 | +2 m            | Thermal Management Lading                   |
+|                     | Hull thickness                       | **+10.65 m**    | Derived (33.0 m - 22.35 m)                  |
+|                     | **Total radius (center → exterior)** | **33.0 m**      | Matches Firmament outer radius (66.0 m / 2) |
+| **Compression**     | TCR_stage                            | **0.96906**     | Rmin/Rmax                                   |
+|                     | Compression factor                   | **8.33e10×**    | 1/TCR_total (TCR_total ≈ 1.2e-11)           |
 
 ---
 
@@ -244,16 +244,16 @@ Performance is recorded under the Guild standard Layer 1 compression-comparison 
 Performance is recorded under the Guild standard Layer 1 compression-comparison method. Effective speed is calculated from the authorized orbital reference velocity of **7,800 m/s** multiplied by the listed total compression factor.
 
 
-| Metric | Value |
-| :--- | :--- |
-| **Active coil length** | **152 m** |
-| **Ring count** | **800** |
-| **Rmax** | **20.05 m** |
-| **Brick net stroke** | **0.65 m** |
-| **Rmin** | **19.40 m** |
-| **TCR_stage** | **0.9675** |
-| **TCR_total** | **~1.2e-11** |
-| **Compression factor** | **8.33e10×** |
+| Metric                           | Value           |
+| :------------------------------- | :-------------- |
+| **Active coil length**           | **152 m**       |
+| **Ring count**                   | **800**         |
+| **Rmax**                         | **20.05 m**     |
+| **Brick net stroke**             | **0.62 m**      |
+| **Rmin**                         | **19.43 m**     |
+| **TCR_stage**                    | **0.96906<br>** |
+| **TCR_total**                    | **~1.2e-11**    |
+| **Compression factor**           | **8.33e10×**    |
 | **Effective speed at 7,800 m/s** | **6.50e14 m/s** |
 
 # Juvian Freelance Ship Classes

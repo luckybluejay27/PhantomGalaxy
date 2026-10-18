@@ -279,7 +279,7 @@ Multiply the per-ring totals by ring count for each coil class. These values inc
 
 **Constraints and Rules**
 
-- **Heat Ejection Rule**: Thermal systems must reject **0.77 GW continuous** (Nimbus baseline, including FPD) to prevent ISCD derating or structural failure. (Corrected from legacy 7.7 GW scale error).
+- **Heat Ejection Rule**: Thermal systems must reject **0.77 GW continuous** (Nimbus baseline, including FPD) to prevent ISCD derating or structural failure.
 - **Placement Rule**: Systems are distributed in the **2m radial × 35–60m axial crawl space** and **ship exterior**.
 - **Redundancy Rule**: **10% buffer** for safety protocols as per Terran Federation’s Compliance Adherence.
 - **Loop Differentiation Rule**: High-temperature multi-ton liquid lithium loops are strictly for inter-ring macro transport to the exterior hull. Localized low-grade copper/FC-72 brick cooling loops must remain strictly intra-brick and interface with the lithium transport only via ringframe heat exchangers.

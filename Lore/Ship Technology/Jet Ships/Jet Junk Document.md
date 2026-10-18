@@ -81,22 +81,22 @@ Where:
 | | Brick geometry | 0.1×0.1×0.15 m | Half-brick dimensions |
 | | Active face area | 0.03 m² | 0.1m × 0.3m face |
 | **Compression** | TCR per stage | 1.0204 | (7.5/7.35) per stage |
-| | Compression factor | 1,229.85× | Sequential compounded |
+| | Compression factor | 1,237.14× | Sequential compounded |
 | | Operating frequency | 900 Hz | 10% safety margin |
 | | Derating factor | 0.75 | Voice coil efficiency |
 
 ### ISCD Compression Performance
 
-| Metric | Value |
-|--------|-------|
-| **Active compression length** | 7.5 m |
-| **Piston pairs** | 30 |
-| **Stroke per pair** | 0.15 m |
-| **TCR per stage** | 1.0204 |
-| **Total stages** | 30 |
-| **Compression factor** | 1,229.85× |
-| **Base velocity** | Mach 2 |
-| **Effective speed** | Mach 2,459.7 |
+| Metric                        | Value      |
+| ----------------------------- | ---------- |
+| **Active compression length** | 7.5 m      |
+| **Piston pairs**              | 30         |
+| **Stroke per pair**           | 0.15 m     |
+| **TCR per stage**             | 1.0204     |
+| **Total stages**              | 30         |
+| **Compression factor**        | 1,237×     |
+| **Base velocity**             | Mach 2     |
+| **Effective speed**           | Mach 2,474 |
 
 ### Calculation Verification
 
@@ -104,11 +104,11 @@ $$TCR_{\text{jet-A}} = \left(\frac{7.5}{7.5 - 0.15}\right)^{30} \times 900 \time
 
 $$= (1.0204)^{30} \times 900 \times 0.75$$
 
-$$= 1.822 \times 900 \times 0.75$$
+$$= 1.8328 \times 900 \times 0.75$$
 
-$$= 1,229.85$$
+$$= 1,237.14$$
 
-$$v_{\text{effective}} = \text{Mach 2} \times 1,229.85 = \text{Mach 2,459.7}$$
+$$v_{\text{effective}} = \text{Mach 2} \times 1,237.14 = \text{Mach 2,474.28}$$
 
 ---
 
@@ -122,22 +122,22 @@ $$v_{\text{effective}} = \text{Mach 2} \times 1,229.85 = \text{Mach 2,459.7}$$
 - Cargo Space: Minimal (personal effects only)
 - Role: High-speed personal transportation. Licensed civilian use only.
 # Class A Jet Detail
-| Category | Metric | Value | Notes |
-|---------|---------|---------|---------|
-| Aircraft Dimensions | Length | ~8 m | Includes 0.5m safety margin |
-| | Width | ~3 m | Typical light aircraft |
-| | Height | ~2 m | Typical light aircraft |
+| Category | Metric | Value  | Notes |
+| ------------------- | ------------------- | ------ | --------------------------- |
+| Aircraft Dimensions | Length | ~8 m   | Includes 0.5m safety margin |
+| | Width | ~3 m   | Typical light aircraft |
+| | Height | ~2 m   | Typical light aircraft |
 | Mass | Dry mass | ~1.5 t | Lightweight jet frame |
 | | Wet mass | ~2.0 t | Including fuel/CNT systems |
 | Power | Battery bank | 50 kWh | Distributed capacitors |
 | | Battery mass | ~50 kg | High-density storage |
 | | Propulsion power | 137 kW | ISCD system requirement |
-| ISCD Geometry | Compression length | 7.5 m | After safety margins |
-| | Piston pairs | 30 | 3 racks × 8 + 6 pairs |
+| ISCD Geometry | Compression length | 7.5 m  | After safety margins |
+| | Piston pairs | 30     | 3 racks × 8 + 6 pairs |
 | | Piston stroke | 0.15 m | Half-brick compression |
 | | Piston spacing | 0.25 m | Standardized mounting |
 | Compression | TCR_per_stage | 1.0204 | (7.5/7.35) per stage |
-| | Compression factor | 1,230× | Sequential compounded |
+| | Compression factor | 1,237× | Sequential compounded |
 | | Operating frequency | 900 Hz | 10% safety margin |
 # ISCD Compression Performance
 Performance calculated using peristaltic sequential compression model. Effective speed represents theoretical maximum with full system utilization.
@@ -148,6 +148,6 @@ Performance calculated using peristaltic sequential compression model. Effective
 | Stroke per pair | 0.15 m |
 | TCR_per_stage | 1.0204 |
 | Total stages | 30 |
-| Compression factor | 1,230× |
-| Effective speed at Mach 2 | Mach 2,460 |
+| Compression factor | 1,237× |
+| Effective speed at Mach 2 | Mach 2,474 |
 Note: Maximum performance rating. Normal operations require significant derating for human safety and structural integrity.
