@@ -3,5 +3,6 @@
   "cssTheme": "Obsidianite",
   "baseFontSizeAction": true,
   "accentColor": "#2f8a8a",
-  "baseFontSize": 16
+  "baseFontSize": 16,
+  "showRibbon": true
 }

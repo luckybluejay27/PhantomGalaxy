@@ -1,16 +1,26 @@
 [← Return to Phantom Galaxy README](https://github.com/luckybluejay27/PhantomGalaxy/blob/main/README.md)
-
 - [ ] Init
   - [ ] Tannon Conlang Completion
   - [ ] The Azar (Finalize details on their obscurity & purpose)
   - [ ] Retcon Juvia to be located in Wolf 1069 B
   - [ ] Terra
     - [ ] Economy Detail
+    - [ ] Time System Document
     - [ ] Engineering
-      - [ ] EMC Engines
-      - [ ] ISCD engine history
+      - [ ] EMC Engines (THE unification tech — restore full treatment)
+      - [ ] ISCD Engine History
       - [ ] Household Architecture and City Planning
     - [ ] Space Traffic Controls
+    - [ ] Terran Origins
+      - [ ] Document Warp timing (6,000 years after modern analogue)
+      - [ ] Document Terran evolution status (3x re-evolved humans)
+      - [ ] Document Early Stellar Era population (approx 1.2 trillion)
+      - [ ] Document Planetary Unification causes
+        - [ ] Climate-driven destabilization/migration
+        - [ ] Financial/settlement collapse (outsized economy failure)
+        - [ ] AI distrust/rampancy (systemic coordination failure)
+        - [ ] Runaway self-replication/grey-goo disaster (taboo establishment)
+        - [ ] Optional visceral scar events (toxification/nuclear legitimacy accelerants)
 - [x] Ship Power and Thermal
   - [x] Power Generation & Conditioning
   - [x] Reactor Sizing & Mass Fraction (Scale for ISCD draw and FPD demands)
@@ -28,7 +38,7 @@
   - [ ] Diagnostics & Isolation
 - [ ] Ship Structure & Lading
   - [ ] Structure & Alignment
-  - [ ] Center of Mass Management (Dynamic trim for FPD burns vs. cargo/fuel shifts)
+  - [ ] Center of Mass Management (Dynamic trim for MPD burns vs. cargo/fuel shifts)
   - [ ] Dry weight baseline
   - [ ] Wet weight calculations (fuel + cargo + consumables)
   - [ ] Loading procedures
@@ -37,7 +47,7 @@
   - [ ] Rework lading to proper units (nanometers, micrometers, micrograms, etc.)
   - [ ] Update Heat Loss Register upon Structure completion
 - [ ] Habitat Systems
-  - [ ] Habitat Gravity Protocols (Spin-gravity vs. acceleration-gravity during FPD continuous thrust)
+  - [ ] Habitat Gravity Protocols (Spin-gravity vs. acceleration-gravity during MPD continuous thrust)
   - [ ] Hab Structures & Hull Attachment
   - [ ] Compartmentalization & Protection from elements
   - [ ] Infrastructure Living
@@ -52,7 +62,11 @@
     - [ ] Energy containment
   - [ ] Detail list of on-board gear and tooling
 - [ ] Job Pipeline & Work Trees
-
+- [ ] Do the math on speed:compression relationship for the jet model — determine whether frequency multiplier belongs in the compression factor or represents a different operational paradigm
+- [ ] Lore & Biology
+  - [ ] Tannon: Add heat pump vascular system explanation (resolves "cold-blooded" wording — thermal transfer, not ectothermy)
+  - [ ] Azar/Ikee'Ikee: Add explicit isolation statement or timeline connect point
+  - [ ] Woven: Add internal controversy texture to classification gap (minor — acknowledges tension with Terran transparency ideals)
 ---
 
 Trash Note

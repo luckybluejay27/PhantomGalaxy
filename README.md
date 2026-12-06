@@ -1,9 +1,10 @@
-[← Return to Phantom Galaxy README](https://github.com/luckybluejay27/PhantomGalaxy/blob/main/README.md)
-
 # Phantom Galaxy Documentation
 
 Explore the lore of Phantom Galaxy by following the links below:
 
+- **Drafts**
+  - [Body Armor Rating](https://github.com/luckybluejay27/PhantomGalaxy/blob/main/Drafts/Body%20Armor%20Rating.md)
+  - [draft](https://github.com/luckybluejay27/PhantomGalaxy/blob/main/Drafts/draft.md)
 - **Lore**
   - [1 Task List](https://github.com/luckybluejay27/PhantomGalaxy/blob/main/Lore/1%20Task%20List.md)
   - **Factions and Adjacent**
@@ -15,14 +16,17 @@ Explore the lore of Phantom Galaxy by following the links below:
       - [Archon Physiology Overview (Composite Species)](https://github.com/luckybluejay27/PhantomGalaxy/blob/main/Lore/Factions%20and%20Adjacent/Archon%20Continuum/Archon%20Physiology%20Overview%20(Composite%20Species).md)
     - **Azar Sovereignty**
       - **Physiology**
-        - [Dormant State of Being](https://github.com/luckybluejay27/PhantomGalaxy/blob/main/Lore/Factions%20and%20Adjacent/Azar%20Sovereignty/Physiology/Dormant%20State%20of%20Being.md)
-        - [Index](https://github.com/luckybluejay27/PhantomGalaxy/blob/main/Lore/Factions%20and%20Adjacent/Azar%20Sovereignty/Physiology/Index.md)
+        - [Dormant](https://github.com/luckybluejay27/PhantomGalaxy/blob/main/Lore/Factions%20and%20Adjacent/Azar%20Sovereignty/Physiology/Dormant.md)
+        - [PhysicalFrames](https://github.com/luckybluejay27/PhantomGalaxy/blob/main/Lore/Factions%20and%20Adjacent/Azar%20Sovereignty/Physiology/PhysicalFrames.md)
+        - [Physiology](https://github.com/luckybluejay27/PhantomGalaxy/blob/main/Lore/Factions%20and%20Adjacent/Azar%20Sovereignty/Physiology/Physiology.md)
+        - [Simulacra](https://github.com/luckybluejay27/PhantomGalaxy/blob/main/Lore/Factions%20and%20Adjacent/Azar%20Sovereignty/Physiology/Simulacra.md)
     - **Ikee'Ikee Hives**
       - [overview](https://github.com/luckybluejay27/PhantomGalaxy/blob/main/Lore/Factions%20and%20Adjacent/Ikee'Ikee%20Hives/overview.md)
     - **Juvian Detail**
       - **Cladistics**
         - **Organisms of Juvia - Phylogeny**
           - [Organisms of Juvia - Phylogeny](https://github.com/luckybluejay27/PhantomGalaxy/blob/main/Lore/Factions%20and%20Adjacent/Juvian%20Detail/Cladistics/Organisms%20of%20Juvia%20-%20Phylogeny/Organisms%20of%20Juvia%20-%20Phylogeny.md)
+          - [Pirutet](https://github.com/luckybluejay27/PhantomGalaxy/blob/main/Lore/Factions%20and%20Adjacent/Juvian%20Detail/Cladistics/Organisms%20of%20Juvia%20-%20Phylogeny/Pirutet.md)
           - **Roqutet**
             - [Roqutet](https://github.com/luckybluejay27/PhantomGalaxy/blob/main/Lore/Factions%20and%20Adjacent/Juvian%20Detail/Cladistics/Organisms%20of%20Juvia%20-%20Phylogeny/Roqutet/Roqutet.md)
       - **Engineering**
@@ -51,13 +55,16 @@ Explore the lore of Phantom Galaxy by following the links below:
       - [The Woven 'Government'](https://github.com/luckybluejay27/PhantomGalaxy/blob/main/Lore/Factions%20and%20Adjacent/The%20Woven/The%20Woven%20'Government'.md)
   - [InterStellar TimeLine](https://github.com/luckybluejay27/PhantomGalaxy/blob/main/Lore/InterStellar%20TimeLine.md)
   - **Ship Technology**
-    - [ISCD Compression Ratios](https://github.com/luckybluejay27/PhantomGalaxy/blob/main/Lore/Ship%20Technology/ISCD%20Compression%20Ratios.md)
-    - [Ship Detail - List of Ships](https://github.com/luckybluejay27/PhantomGalaxy/blob/main/Lore/Ship%20Technology/Ship%20Detail%20-%20List%20of%20Ships.md)
-    - [Ship Materials Average Lading](https://github.com/luckybluejay27/PhantomGalaxy/blob/main/Lore/Ship%20Technology/Ship%20Materials%20Average%20Lading.md)
-    - [Ship Operations](https://github.com/luckybluejay27/PhantomGalaxy/blob/main/Lore/Ship%20Technology/Ship%20Operations.md)
-    - [Ship Propulsion Systems](https://github.com/luckybluejay27/PhantomGalaxy/blob/main/Lore/Ship%20Technology/Ship%20Propulsion%20Systems.md)
+    - **Jet Ships**
+      - [Jet Junk Document](https://github.com/luckybluejay27/PhantomGalaxy/blob/main/Lore/Ship%20Technology/Jet%20Ships/Jet%20Junk%20Document.md)
+    - [Shipspace Communication and Navigation](https://github.com/luckybluejay27/PhantomGalaxy/blob/main/Lore/Ship%20Technology/Shipspace%20Communication%20and%20Navigation.md)
+    - **Star Ships**
+      - [ISCD Compression Ratios](https://github.com/luckybluejay27/PhantomGalaxy/blob/main/Lore/Ship%20Technology/Star%20Ships/ISCD%20Compression%20Ratios.md)
+      - [Ship Detail - List of Ships](https://github.com/luckybluejay27/PhantomGalaxy/blob/main/Lore/Ship%20Technology/Star%20Ships/Ship%20Detail%20-%20List%20of%20Ships.md)
+      - [Ship Energy Architecture](https://github.com/luckybluejay27/PhantomGalaxy/blob/main/Lore/Ship%20Technology/Star%20Ships/Ship%20Energy%20Architecture.md)
+      - [Ship Materials Average Lading](https://github.com/luckybluejay27/PhantomGalaxy/blob/main/Lore/Ship%20Technology/Star%20Ships/Ship%20Materials%20Average%20Lading.md)
+      - [Ship Propulsions](https://github.com/luckybluejay27/PhantomGalaxy/blob/main/Lore/Ship%20Technology/Star%20Ships/Ship%20Propulsions.md)
+      - [Ship Speed Lookup Table](https://github.com/luckybluejay27/PhantomGalaxy/blob/main/Lore/Ship%20Technology/Star%20Ships/Ship%20Speed%20Lookup%20Table.md)
 - [README](https://github.com/luckybluejay27/PhantomGalaxy/blob/main/README.md)
-- **ZArchive**
-  - [Ship Mechanisms](https://github.com/luckybluejay27/PhantomGalaxy/blob/main/ZArchive/Ship%20Mechanisms.md)
 
-Documentation generated automatically on 2026-05-30 07:34:37 UTC
+Documentation generated automatically on 2026-12-06 13:04:37 UTC
