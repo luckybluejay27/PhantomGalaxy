@@ -1,0 +1,213 @@
+/* ==========================================================================
+   Lore Export — shared stylesheet (sidecar, copied verbatim by the build)
+   Light theme: classic manuscript styling
+   Dark theme:  GitHub Dark (Primer dark_default palette)
+                https://primer.style/product/primitives/color/
+   ========================================================================== */
+
+:root {
+    /* ---- Typography ---- */
+    --font-body: "Charis SIL", serif;
+    --font-code: "DejaVu Sans Mono", monospace;
+
+    /* ---- Layout ---- */
+    --page-max-width: 900px;
+    --page-margin: 2em auto;
+    --line-height: 1.6;
+
+    /* ---- Color: light theme — Flexoki "paper" (MIT) ----
+       https://stephango.com/flexoki                                  */
+    --color-bg: #fffcf0;                /* paper        (bg)          */
+    --color-text: #100f0f;              /* ink          (tx)          */
+    --color-text-muted: #6f6e69;        /* muted text   (tx-2)        */
+    --color-heading-rule: #575653;      /* base-700     (h1 underline)*/
+    --color-table-border: #cecdc3;      /* ui           (borders)     */
+    --color-table-header-bg: #f2f0e5;   /* bg-2                       */
+    --color-table-stripe: #f6f4ea;      /* between bg-2 and paper     */
+    --color-code-bg: #f2f0e5;           /* bg-2                       */
+    --color-code-border: transparent;
+    --color-quote-rule: #cecdc3;        /* ui           (blockquote)  */
+    --color-quote-text: #6f6e69;        /* tx-2                       */
+    --color-rule: #dad8ce;              /* ui-2         (<hr>)        */
+    --color-link: #205ea6;              /* blue-600  (light accent)    */
+    --color-link-visited: #5e409d;      /* purple-600                 */
+
+    /* ---- Color: dark-mode toggle button ---- */
+    --toggle-bg: #f2f0e5;
+    --toggle-text: #100f0f;
+    --toggle-border: #cecdc3;
+    --toggle-hover-bg: #e6e4d9;
+}
+
+/* --------------------------------------------------------------------------
+   Dark mode: GitHub Dark / Primer dark_default
+   Overriding tokens here (not properties) is the whole trick — everything
+   below only ever reads var(--...), so the palette swap is one block.
+   -------------------------------------------------------------------------- */
+html[data-theme="dark"] {
+    --color-bg: #0d1117;                /* canvas.default */
+    --color-text: #e6edf3;              /* fg.default */
+    --color-heading-rule: #30363d;      /* border.default */
+    --color-table-border: #30363d;      /* border.default */
+    --color-table-header-bg: #161b22;   /* canvas.subtle */
+    --color-table-stripe: #161b22;      /* canvas.subtle */
+    --color-code-bg: #161b22;
+    --color-code-border: #21262d;       /* border.muted */
+    --color-quote-rule: #30363d;
+    --color-quote-text: #8b949e;        /* fg.muted */
+    --color-rule: #21262d;
+    --color-link: #58a6ff;              /* accent */
+    --color-link-visited: #a371f7;      /* done purple */
+
+    --toggle-bg: #21262d;
+    --toggle-text: #e6edf3;
+    --toggle-border: #30363d;
+    --toggle-hover-bg: #30363d;
+    --color-text-muted: #8b949e;        /* fg.muted */
+}
+
+/* --------------------------------------------------------------------------
+   Base
+   -------------------------------------------------------------------------- */
+
+html {
+    background: var(--color-bg);
+}
+
+body {
+    max-width: var(--page-max-width);
+    margin: var(--page-margin);
+    padding: 0 1em;
+    font-family: var(--font-body);
+    line-height: var(--line-height);
+    color: var(--color-text);
+}
+
+a {
+    color: var(--color-link);
+}
+
+.text-muted {
+    color: var(--color-text-muted);
+}
+
+a:visited {
+    color: var(--color-link-visited, auto);
+}
+
+hr {
+    border: none;
+    border-top: 1px solid var(--color-rule);
+    margin: 2em 0;
+}
+
+/* --------------------------------------------------------------------------
+   Headings
+   -------------------------------------------------------------------------- */
+
+h1, h2, h3, h4, h5, h6 {
+    line-height: 1.25;
+    margin-top: 1.5em;
+    margin-bottom: 0.5em;
+}
+
+h1 {
+    border-bottom: 2px solid var(--color-heading-rule);
+    padding-bottom: 0.2em;
+}
+
+/* --------------------------------------------------------------------------
+   Tables
+   -------------------------------------------------------------------------- */
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+    margin: 1.5em 0;
+    font-size: 0.95em;
+}
+
+th, td {
+    border: 1px solid var(--color-table-border);
+    padding: 6px 10px;
+    text-align: left;
+    vertical-align: top;
+}
+
+th {
+    background: var(--color-table-header-bg);
+    font-weight: bold;
+}
+
+tr:nth-child(even) {
+    background: var(--color-table-stripe);
+}
+
+/* --------------------------------------------------------------------------
+   Code
+   -------------------------------------------------------------------------- */
+
+code {
+    background: var(--color-code-bg);
+    border: 1px solid var(--color-code-border, transparent);
+    padding: 1px 4px;
+    border-radius: 3px;
+    font-family: var(--font-code);
+    font-size: 0.9em;
+}
+
+pre {
+    background: var(--color-code-bg);
+    border: 1px solid var(--color-code-border, transparent);
+    padding: 1em;
+    border-radius: 4px;
+    overflow-x: auto;
+}
+
+pre code {
+    background: none;
+    border: none;
+    padding: 0;
+}
+
+/* --------------------------------------------------------------------------
+   Blockquotes
+   -------------------------------------------------------------------------- */
+
+blockquote {
+    border-left: 4px solid var(--color-quote-rule);
+    margin: 1em 0;
+    padding: 0.5em 1em;
+    color: var(--color-quote-text);
+}
+
+/* --------------------------------------------------------------------------
+   Math (MathJax inherits body color via data-theme; guard against injected
+   color styles anyway)
+   -------------------------------------------------------------------------- */
+
+mjx-container {
+    color: var(--color-text);
+}
+
+/* --------------------------------------------------------------------------
+   Theme toggle button (injected by theme.js)
+   -------------------------------------------------------------------------- */
+
+#theme-toggle {
+    position: fixed;
+    top: 1em;
+    right: 1em;
+    padding: 0.4em 0.7em;
+    font-size: 1.1em;
+    border: 1px solid var(--toggle-border);
+    border-radius: 4px;
+    background: var(--toggle-bg);
+    color: var(--toggle-text);
+    cursor: pointer;
+    z-index: 10;
+}
+
+#theme-toggle:hover {
+    background: var(--toggle-hover-bg);
+}
