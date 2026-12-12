@@ -64,11 +64,11 @@ All civilian and freelance starships in Federation jurisdiction use hybrid Fusio
 - **Reaction Cell Cassettes:** Replacement magnetic pinch sleeves and consumable ignition targets housed in automated, armored cassette racks adjacent to core containment. Manual handling of unshielded reaction cells is prohibited during operations.
     
 
-#### 1.1.2 TPC Array Standoff & Thermal Gap
+#### 1.1.2 TPV Array Standoff & Thermal Gap
 
-- **Optico-Thermal Standoff:** TPC solid-state photon-harvesting panels must maintain axisymmetric standoff of exactly $1.85\text{ m} \pm 0.05\text{ m}$ from the outer boundary of the primary plasma chamber.
+- **Optico-Thermal Standoff:** TPV solid-state photon-harvesting panels must maintain axisymmetric standoff of exactly $1.85\text{ m} \pm 0.05\text{ m}$ from the outer boundary of the primary plasma chamber.
     
-- **Flux Uniformity:** The $1.85\text{ m}$ vacuum gap serves as the primary infrared radiation transport corridor. TPC panels must be actively cooled via liquid-lithium heat pipes to maintain semiconductor junction temperatures below $1,400\text{ K}$, ensuring $\ge 42\%$ electrical conversion efficiency.
+- **Flux Uniformity:** The $1.85\text{ m}$ vacuum gap serves as the primary infrared radiation transport corridor. TPV panels must be actively cooled via liquid-lithium heat pipes to maintain semiconductor junction temperatures below $1,400\text{ K}$, ensuring $\ge 42\%$ electrical conversion efficiency.
     
 
 #### 1.1.3 Fissile Fuel Charge Storage & EMC Standardization
@@ -94,7 +94,7 @@ All civilian and freelance starships in Federation jurisdiction use hybrid Fusio
 
 #### 1.1.6 Intermediate Electrical Coupling
 
-- **Direct Grid Tapping Prohibited:** Primary hybrid reactors generate zero direct household AC/DC current. All kinetic, thermal, and radiant energy must pass through the TPC photon-absorption loop into hybrid supercapacitor and main battery banks (Segment 2) prior to distribution across the ship bus or ISCD radial stroke coils.
+- **Direct Grid Tapping Prohibited:** Primary hybrid reactors generate zero direct household AC/DC current. All kinetic, thermal, and radiant energy must pass through the TPV photon-absorption loop into hybrid supercapacitor and main battery banks (Segment 2) prior to distribution across the ship bus or ISCD radial stroke coils.
     
 
 ### 1.2 Aft Radiation & Thermal Exclusion Zone (AR-TEZ)
@@ -108,7 +108,7 @@ The posterior $50\%$ of any starship's total volumetric footprint is legally cla
 - **Forward Attenuation Shielding:** A shadow shield (borated polyethylene, depleted uranium, liquid water channels) of $\ge 1.2\text{ m}$ thickness must separate the Aft Engineering Zone from the Forward Habitable Zone.
     
 
-## Segment 2 — TPC Intermediate Conversion Loop
+## Segment 2 — TPV Intermediate Conversion Loop
 
 ### 2.1 The Intermediate Pre-Charge Requirement
 
@@ -116,16 +116,16 @@ Direct line tapping from reactor cores to general ship systems is strictly illeg
 
 ```
 +------------------+     Thermal Radiant     +------------------+      DC Electrical     +------------------+
-|   Hybrid Core    | ----------------------> |    TPC Array     | ---------------------> | Primary Storage  |
+|   Hybrid Core    | ----------------------> |    TPV Array     | ---------------------> | Primary Storage  |
 | (Fusion-Fission) |  (IR/UV Photon Flux)    |   (Solid State)  |     (206 Wh/kg)        | (Capacitor/Batt) |
 +------------------+                         +------------------+                        +------------------+
 ```
 
 - **Intermediate Conversion:** Core energy extracted as high-intensity IR/UV thermal radiance from the primary reaction containment lining.
     
-- **TPC Absorption:** Solid-state TPC arrays absorb radiant photon flux, converting to raw DC electrical power at $\ge 42\%$ efficiency.
+- **TPV Absorption:** Solid-state TPV arrays absorb radiant photon flux, converting to raw DC electrical power at $\ge 42\%$ efficiency.
     
-- **Mandatory Pre-Charge Loop:** All TPC-generated electrical energy must feed into Hybrid Supercapacitor and Battery Storage Banks before routing to general ship systems, life support, or ISCD actuation coils.
+- **Mandatory Pre-Charge Loop:** All TPV-generated electrical energy must feed into Hybrid Supercapacitor and Battery Storage Banks before routing to general ship systems, life support, or ISCD actuation coils.
     
 
 ### 2.2 Battery Bank & Storage Lading Baselines
@@ -169,7 +169,7 @@ The vessel's energy storage employs a three-layer HESS to balance energy density
 
 - **Function:** Instantaneous peak power delivery and regenerative braking absorption.
     
-- **Technology:** Space-grade lithium-free hybrid supercapacitors.
+- **Technology:** solid-state graphene-aerogel / quantum-dielectric hybrid supercapacitors.
     
 - **Specification:** $206\text{ Wh/kg}$ ($59.74\text{ Wh/L}$, $3.3\text{ V}$ baseline cell).
     
@@ -182,7 +182,7 @@ The vessel's energy storage employs a three-layer HESS to balance energy density
 
 #### System Integration
 
-- TPC arrays convert reactor thermal energy to $504\text{ MW}_{\text{e}}$ (Nimbus).
+- TPV arrays convert reactor thermal energy to $504\text{ MW}_{\text{e}}$ (Nimbus).
     
 - Layer 1 stores bulk energy; Layer 2 stabilizes voltage; Layer 3 delivers instantaneous peak power to ISCD coils.
     
@@ -191,28 +191,28 @@ The vessel's energy storage employs a three-layer HESS to balance energy density
 
 #### Operational Notes
 
-- TPC arrays continuously trickle-charge Layer 1 during normal operations.
+- TPV arrays continuously trickle-charge Layer 1 during normal operations.
     
-- A $26\text{-second}$ full-power ISCD sprint consumes $1.414\text{ MWh}$ from storage ($195.84\text{ MW}$ deficit beyond TPC output).
+- A $26\text{-second}$ full-power ISCD sprint consumes $1.414\text{ MWh}$ from storage ($195.84\text{ MW}$ deficit beyond TPV output).
     
 - Total HESS mass remains negligible compared to reactor ballast ($10.5\text{ kt}$ for Nimbus).
     
 
 ## Segment 3 — Reaction Drive Integration & Thrust-Tier Power Allocations
 
-Primary hybrid reactors supply energy as direct thermodynamic plasma for realspace propulsion and as TPC-converted electricity for general vessel grids and ISCD actuation.
+Primary hybrid reactors supply energy as direct thermodynamic plasma for realspace propulsion and as TPV-converted electricity for general vessel grids and ISCD actuation.
 
 ```
 +---------------------------------------------------------------------------------+
 |                            PROPULSION THRUST TIERS                              |
 +---------------------------------------------------------------------------------+
-|  HIGH:  Magnetic Pinch Nuclear (Uranium)  --> Full Escape / Inter-System Burn  |
+|  HIGH:  Magneto-Inertial Salt-Slurry Nuclear (Uranium)  --> Full Escape / Inter-System Burn  |
 |  MED:   Hydrogen Plasma Thermal Burn      --> Standard Sub-Light Transit        |
-|  LOW:   Cold Electron / Aux Ion Jet       --> Precision Station-Keeping / Docking |
+|  LOW:   Field-Emission Electric Propulsion (FEEP) & Neutralized Ion Micro-Thrusters       --> Precision Station-Keeping / Docking |
 +---------------------------------------------------------------------------------+
 ```
 
-### 3.1 Tier I: Magnetic Pinch Nuclear Drive (High Thrust / Heavy Escape)
+### 3.1 Tier I: Magneto-Inertial Salt-Slurry Nuclear Drive (High Thrust / Heavy Escape)
 
 - **Fuel:** $50\%\ \text{U-235/238}$ Eutectic Salt Slurry ($10\text{ t}$ baseline, Nimbus) injected into the D-T plasma pinch.
     
@@ -230,11 +230,11 @@ Primary hybrid reactors supply energy as direct thermodynamic plasma for realspa
 - **Mandate:** Standard in-system transit, orbital insertion, and high-speed maneuvering within regulated flight corridors.
     
 
-### 3.3 Tier III: Cold Electron & Auxiliary Ion Discharge (Low Thrust / Precision Station-Keeping)
+### 3.3 Tier III: Field-Emission Electric Propulsion (FEEP) & Neutralized Ion Micro-Thrusters (Low Thrust / Precision Station-Keeping)
 
 - **Fuel:** Stored electron current / ionized noble gas.
     
-- **Dynamics:** Reactor in idle maintenance mode ($5\%\text{--}15\%$ yield). Power drawn from TPC-charged main battery banks to drive electrostatic micro-thrusters.
+- **Dynamics:** Reactor in idle maintenance mode ($5\%\text{--}15\%$ yield). Power drawn from TPV-charged main battery banks to drive electrostatic micro-thrusters.
     
 - **Mandate:** Precision docking, fine attitude control, atmosphere-adjacent maneuvers, and harbor navigation.
     
@@ -243,9 +243,9 @@ Primary hybrid reactors supply energy as direct thermodynamic plasma for realspa
 
 When the ISCD is engaged, primary reaction drives lock into Tier III or Idle Mode.
 
-- **Power Handover:** Reactor TPC generation redirected $100\%$ into charging ISCD capacitor banks.
+- **Power Handover:** Reactor TPV generation redirected $100\%$ into charging ISCD capacitor banks.
     
-- **Coil Pulse Requirement:** At $1\text{ kHz}$ baseline pulse rate, all $200\text{ rings}$ (Nimbus-class) draw $\sim 699.84\text{ MW}$ instantaneous peak power, demanding maximum discharge rates from TPC-buffered capacitor banks.
+- **Coil Pulse Requirement:** At $1\text{ kHz}$ baseline pulse rate, all $200\text{ rings}$ (Nimbus-class) draw $\sim 699.84\text{ MW}$ instantaneous peak power, demanding maximum discharge rates from TPV-buffered capacitor banks.
     
 
 ## Segment 4 — Ship Class Power & Reactor Compliance Matrix
@@ -259,7 +259,7 @@ Configuring systems below these parameters constitutes a Class-A core violation.
 |**Max Hybrid Cores Permitted**|$3$|$3$|$5$|$8$|
 |**Installed Reactor Class**|$3\times\text{Apex-5}$|$3\times\text{Apex-7}$|$5\times\text{Apex-9}$|$8\times\text{Apex-12}$|
 |**Total Thermal Output (**$100\%$**)**|$1,200\text{ MW}_{\text{th}}$|$1,800\text{ MW}_{\text{th}}$|$3,500\text{ MW}_{\text{th}}$|$6,400\text{ MW}_{\text{th}}$|
-|**TPC Electric Conversion (**$42\%$**)**|$504\text{ MW}_{\text{e}}$|$756\text{ MW}_{\text{e}}$|$1,470\text{ MW}_{\text{e}}$|$2,688\text{ MW}_{\text{e}}$|
+|**TPV Electric Conversion (**$42\%$**)**|$504\text{ MW}_{\text{e}}$|$756\text{ MW}_{\text{e}}$|$1,470\text{ MW}_{\text{e}}$|$2,688\text{ MW}_{\text{e}}$|
 |**Battery Bank Capacity**|$10\text{ MWh}$|$20\text{ MWh}$|$40\text{ MWh}$|$60\text{ MWh}$|
 |**Battery Bank Mass**|$28.6\text{ t}$|$57.1\text{ t}$|$114.2\text{ t}$|$172.0\text{ t}$|
 |**Uranium Salt Feedstock Lading**|$10.0\text{ t}$|$60.0\text{ t}$|$120.0\text{ t}$|$180.0\text{ t}$|
@@ -269,7 +269,7 @@ Configuring systems below these parameters constitutes a Class-A core violation.
 
 ## Segment 5 — Authorization & Enforcement Register
 
-This register is a legal mandate. Signatures below certify that listed power generation baselines, TPC intermediate loop rules, and thermal density limits represent the official statutory standard for Terran Federation spaceflight.
+This register is a legal mandate. Signatures below certify that listed power generation baselines, TPV intermediate loop rules, and thermal density limits represent the official statutory standard for Terran Federation spaceflight.
 
 |   |   |   |
 |---|---|---|

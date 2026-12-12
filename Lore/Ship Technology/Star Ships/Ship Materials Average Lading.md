@@ -89,7 +89,7 @@ Dedicated thermal spreaders are not booked as a separate lading class; local hea
 |Part|Material Choice|Function|Per-Brick Volume Allowance|Per-Brick Mass Allowance|
 |---|---|---|---|---|
 |**Brick Surface / Carrier**|Alumina–mullite oxide/oxide CMC|Provides the rigid structural container for packaged actuator cells; maintains alignment and brick integrity|**~240 cm³/brick**|**~566 g/brick** using **2.36 g/cm³** first-pass Ox/Ox CMC density|
-|**Shared Vapor Cooling Network**|**Copper microchannels with FC-72 working fluid**|Moves heat from enclosed cells to brick manifolds and ringframe cooling loops; also performs local heat-spreading through the channel lattice|**~150 cm³/brick** total cooling-network envelope|**~250 g/brick** using effective split: **40% vapor void / 45% Cu / 15% FC-72 charge**|
+|**Shared Vapor Cooling Network**|**Copper microchannels with high-temp PFPE dielectric fluid**|Moves heat from enclosed cells to brick manifolds and ringframe cooling loops; also performs local heat-spreading through the channel lattice|**~150 cm³/brick** total cooling-network envelope|**~250 g/brick** using effective split: **40% vapor void / 45% Cu / 15% PFPE charge**|
 |**Field Isolation / Trace Hull**|NiZn ferrite-loaded polyimide ceramic composite with steel-capped copper traces|Suppresses magnetic cross-talk between adjacent cell coils while carrying isolated pulse-power traces to each coil|**~100 cm³/brick**, approx. **99:1 composite:trace-metal by volume**|**~384 g/brick** using **70:30 NiZn ferrite:polyimide composite** and **90:10 copper:steel trace metal by volume**|
 |**Thermal Ceramic Bonding / Interface Media**|Two-stage ceramic bonding set: primary high-temperature ceramic interface bond + secondary lower-temperature capillary fill / wick-anchor media, approx. **1:1 by volume**|Bonds CVD SiC cell shells, Al₂O₃–mullite Ox/Ox CMC carrier geometry, silicon-nitride channel liners, and ceramic wick contact surfaces while preserving alignment during laminated assembly|**~50 cm³/brick**, approx. **25 cm³ primary bond / 25 cm³ capillary fill**|**~128 g/brick** using **2.55 g/cm³** first-pass glass-ceramic / polymer-derived ceramic density|
 
@@ -142,13 +142,13 @@ Capacitor lading covers the minimum energy storage required to drive piston actu
 - **Energy Storage Rule**: Capacitor banks must store sufficient energy for **one full stroke at 80% max load** (no full-throttle operation).
 - **Placement Rule**: Banks are distributed in the **2m radial × 35–60m axial crawl space**.
 - **Redundancy Rule**: **1 cell per 2 rings** (for Nimbus) to ensure even distribution and fault tolerance.
-- **Material Rule**: Use **space-grade lithium-free hybrid supercapacitors** (206 Wh/kg, 59.74 Wh/L, 3.3V).
+- **Material Rule**: Use **solid-state graphene-aerogel / quantum-dielectric hybrid supercapacitors** (206 Wh/kg, 59.74 Wh/L, 3.3V).
 
 ---
 
 |**Part**|**Material Choice**|**Function**|**Per-Ring Quantity**|**Per-Ring Mass**|**Per-Ring Volume**|**Notes**|
 |---|---|---|---|---|---|---|
-|Supercapacitor Cells|Space-grade lithium-free hybrid (206 Wh/kg, 59.74 Wh/L, 3.3V)|Energy storage for piston actuation and regenerative braking|0.5 cells|2.75 kg|10 L|1 kWh cells, 400×300×167 mm, 5.5 kg each. Distributed every 2 rings.|
+|Supercapacitor Cells|Solid-state graphene-aerogel / quantum-dielectric hybrid (206 Wh/kg, 59.74 Wh/L, 3.3V)|Energy storage for piston actuation and regenerative braking|0.5 cells|2.75 kg|10 L|1 kWh cells, 400×300×167 mm, 5.5 kg each. Distributed every 2 rings.|
 |Capacitor Buswork|Copper busbars with ceramic insulation|Power distribution to RSL actuators|Included in cell mass|Included|Included|Integral to cell assembly. $1|
 |Thermal Management|Passive cooling (integrated with ringframe)|Heat dissipation for banks|Included in cell mass|Included|Included|Assumes shared cooling loops.|
 
@@ -282,16 +282,16 @@ Multiply the per-ring totals by ring count for each coil class. These values inc
 - **Heat Ejection Rule**: Thermal systems must reject **0.77 GW continuous** (Nimbus baseline, including FPD) to prevent ISCD derating or structural failure.
 - **Placement Rule**: Systems are distributed in the **2m radial × 35–60m axial crawl space** and **ship exterior**.
 - **Redundancy Rule**: **10% buffer** for safety protocols as per Terran Federation’s Compliance Adherence.
-- **Loop Differentiation Rule**: High-temperature multi-ton liquid lithium loops are strictly for inter-ring macro transport to the exterior hull. Localized low-grade copper/FC-72 brick cooling loops must remain strictly intra-brick and interface with the lithium transport only via ringframe heat exchangers.
+- **Loop Differentiation Rule**: High-temperature multi-ton liquid lithium loops are strictly for inter-ring macro transport to the exterior hull. Localized low-grade copper/PFPE brick cooling loops must remain strictly intra-brick and interface with the lithium transport only via ringframe heat exchangers.
 
 |Part|Material Choice|Function|Per-Ring Quantity|Per-Ring Mass|Per-Ring Volume|Notes|
 |---|---|---|---|---|---|---|
 |**Graphite Foam Radiators**|Graphite foam, niobium alloy|Passive heat ejection via thermal radiation|42.5 m² area|85 kg|42.5 L|0.1 MW/m² efficiency; covers 3.85 MW/ring baseline plus 10% buffer.|
 |**Lithium Transport Pipes**|Niobium alloy + liquid lithium|Active high-temp heat transport from ring manifolds to hull|1 loop|1.6 t|0.6 m³|5 MW/ring transport capacity. Inter-ring macro transport only. Does not enter brick envelope.|
-|**Droplet Radiator Array**|Tungsten/rhenium droplets|Ultra-high transient heat rejection|1 array|150 kg|0.1 m³|0.5 MW/m²; supplemental peak ejection. Corrected mass accounts for W/Re alloy density in emitter hardware.|
-|**Molten Lithium Pumps**|Niobium alloy + liquid lithium|Drives primary ring-to-hull transport|2 loops|2 t|0.2 m³|Strictly external to brick cassettes; interfaces with FC-72 loops at ringframe heat exchangers.|
+|**Droplet Radiator Array**|Tungsten/rhenium droplets|Ultra-high transient heat rejection|1 array|150 kg|0.1 m³|0.5 MW/m² (collector-capture limited); supplemental peak ejection. Corrected mass accounts for W/Re alloy density in emitter hardware.|
+|**Molten Lithium Pumps**|Niobium alloy + liquid lithium|Drives primary ring-to-hull transport|2 loops|2 t|0.2 m³|Strictly external to brick cassettes; interfaces with PFPE loops at ringframe heat exchangers.|
 |**Heat Pipe Network**|Sodium/potassium + wicking|Passive phase-change heat transfer|10 loops|0.1 t|0.05 m³|10 MW/m² flux; parallel to lithium loops for structural redundancy.|
-|**Brick Cooling Loops**|Copper microchannels + FC-72|Local heat removal from bricks|360 units|90 kg|54 L|15 MW/ring capacity (3 GW ship-wide total). Strictly intra-brick local cooling. Matches Section 2.2 lading totals.|
+|**Brick Cooling Loops**|Copper microchannels + high-temp PFPE dielectric fluid|Local heat removal from bricks|360 units|90 kg|54 L|15 MW/ring capacity (3 GW ship-wide total). Strictly intra-brick local cooling. Matches Section 2.2 lading totals.|
 |**LiF Heat Banks**|Lithium fluoride|Thermal buffering for transient spikes|0.1 banks|51 kg|19.3 L|1.04 MJ/kg latent heat capacity. Mass/volume mathematically consistent with 2,640 kg/m³ density.|
 |**Molten Salt Banks**|Lithium hydride (LiH)|High-energy thermal buffering|0.1 banks|10 kg|12.8 L|2.9 MJ/kg latent heat capacity. Volume corrected to reflect ~780 kg/m³ density.|
 

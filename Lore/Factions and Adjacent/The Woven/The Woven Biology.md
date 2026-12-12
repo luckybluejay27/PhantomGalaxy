@@ -10,7 +10,7 @@ This document serves as your **introductory briefing**, providing foundational k
 
 ## **Overview: The Woven and Their Biology**
 
-The Woven are a **distributed bioelectric fungal network**, originating from a **unicellular Mycocyte**, an organism resembling both neurons and fungi in structure and function. Unlike typical fungi, Mycocytes **consume microbial life and simple sugars**, metabolizing them into **oxygen and sodium-based compounds** as byproducts. While an individual Mycocyte is non-sentient, their collective behavior leads to the emergence of intelligence.
+The Woven are a **distributed bioelectric fungal network**, originating from a **unicellular Mycocyte**, an organism resembling both neurons and fungi in structure and function. Unlike typical fungi, Mycocytes **consume microbial life and simple sugars**, metabolizing them into **sodium-based compounds**, while generating **oxygen** as a byproduct via **radiotrophic and bioelectric electrolysis**. While an individual Mycocyte is non-sentient, their collective behavior leads to the emergence of intelligence.
 
 ---
 

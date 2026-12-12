@@ -1,5 +1,12 @@
-For a list of currently available words, please refer to the [[Juvian Lexicon]]
-## Syntax
+---
+conlang: juvian
+standard: Joint Transcription v2.1
+engine: XeLaTeX/LuaLaTeX (fontspec + unicode-math)
+fonts: DejaVu Sans / STIX Two Math
+glyph-check: "⊃ ⊂ ⋉ ʞ ◉ ◇ ∤ ∦ ʋ ≁ ≉ ≇ ◎ ⊢ ⊣ ⊀ ∿ ∽ ɍ ǀ ǃ ǁ ∼ ≈ ≋ ‹ › ø ʼ ʽ ː"
+---
+<sub> For a list of currently available words, please refer to the [[Juvian Lexicon]] </sub>
+# Syntax
 
 Juvian is relation-dependent SVO by default:
 
@@ -196,7 +203,7 @@ Instead, interrogatives are built as follows:
 | Who          | **zet-**    | Identity / Agent       | **zet-ɹpuβɸʔu?**           | Who eats?            |
 | What         | **fet-**    | Object / Action target | **fet-ʊɸʔɸʒaʔ?**           | What did they sleep? |
 | When         | **tok-**    | Time / Sequence        | **tok-eluɸʒaʔ?**           | When did they give?  |
-| Where        | **ʃok-**    | Place / Location       | **ʃok-kiɹkɸʒan?**          | Where do we take?    |
+| Where        | **ʒok-**    | Place / Location       | **ʒok-kiɹkɸʒan?**          | Where do we take?    |
 | Why          | **nekʃa-**  | Cause / Reason         | **nekʃa-ɪqɸʔu?**           | Why do you speak?    |
 | How (manner) | **teka-**   | Method / Process       | **teka-ɹpuβɸʒan?**         | How do we eat?       |
 | Which        | **hera-**   | Choice / Specificity   | **hera-eluɸʒaʔ koni hok?** | Which did they give? |
@@ -406,7 +413,7 @@ Formal speech may quantify this as: *"three-stack figure."*
 
 ---
 
-### Modular System (Letter-Based Notation with Morphological Clarity)
+# Modular System (Letter-Based Notation with Morphological Clarity)
 
 - Letter brackets represent **group identifiers**, not raw values.
 - `[A0]` = 1 group of 8 → `hette`
@@ -414,11 +421,11 @@ Formal speech may quantify this as: *"three-stack figure."*
 - `[A000]` = 1 group of 512 → `hetke'hetteke`
 
 **Morphological Pattern:**
-- Numbers follow a consistent **<root> + 'ke'** form to indicate group scaling.
+- Numbers follow a consistent **⟨root⟩ + 'ke'** form to indicate group scaling.
 - **Exception**: The final digit in each quad **does not** take `'ke`, preserving its root form as a positional anchor.
 - **Further Exception**: The root `ette` becomes **et** when used as a terminal digit.
 
-**Naming pattern:** `[Nθ] = <root> + 'ke'`
+**Naming pattern:** `[Nθ] = ⟨root⟩ + 'ke'`
 
 > [G] + [A] = [A0] → triggers new digit group
 
@@ -426,3 +433,91 @@ Formal speech may quantify this as: *"three-stack figure."*
 > `[ABCD,EFG0]` → `rokke'nokke'hokke'kek uβt rekke'tekke'hetke'et`
 
 Letter brackets **clarify** scale and **preserve Juvian mod logic**; `uβt` structures stack breaks.
+
+## Juvian Orthography & Alphabet v2.1
+
+### Seat rule
+
+A **seat** = a phoneme whose base glyph is its own. Anything built from
+another letter's glyph (+ marks) is a **composition** and holds no seat:
+ejectives, implosives, the `Cɵ` fusions, the fossil. **30 seated = 36₈.**
+
+### Master table — 30 seated characters
+
+| # | Class | Phoneme | Glyph | Code point(s) | Notes |
+|---|---|---|---|---|---|
+| 1 | Stop | p | ⊃ | U+2283 | front plate closure, mirror of t |
+| 2 | Stop | t | ⊂ | U+2282 | semi-closed approach curve |
+| 3 | Stop | k | ⋉ | U+22C9 | the settle — closure angle |
+| 4 | Stop | q | ʞ | U+029E | inverted k — one place deeper (heritage) |
+| 5 | Stop | ʔ | ◉ | U+25C9 | solid center — the sealed throat |
+| 6 | Utility | g | ◇ | U+25C7 | rare native velar; post-contact its seat rented to foreign transcription |
+| 7 | Fricative | ɸ | ∤ | U+2224 | plate hiss — single bar + escape slash |
+| 8 | Fricative | β | ∦ | U+2226 | voiced plate hum — doubled bars |
+| 9 | Fricative | v | ʋ | U+028B | palp-edge fricative — heritage; the merge the record outvoted |
+| 10 | Fricative | s | ≁ | U+2241 | mid-tract hiss — single slashed wave |
+| 11 | Fricative | ʒ | ≉ | U+2249 | voiced buzz — doubled slashed wave |
+| 12 | Fricative | χ | ≇ | U+2247 | deep rasp — anchored wave, doubled cut |
+| 13 | Fricative | h | ◎ | U+25CE | hollow center — open breath |
+| 14 | Affricate | t͡ʃ | ⊀ | U+2280 | closure that severs on release |
+| 15 | Nasal | m | ⊢ | U+22A2 | labial contact + through-line |
+| 16 | Nasal | n | ⊣ | U+22A3 | alveolar contact + through-line |
+| 17 | Liquid | l | ∿ | U+223F | neutral lateral — plain glide |
+| 18 | Liquid | ʎ | ∽ | U+223D | palatal — the mirrored wave |
+| 19 | Liquid | ɹ | ɍ | U+024D | retroflex — heritage r |
+| 20 | Click | ǀ (dental) | ǀ | U+01C0 | person sphere — heritage |
+| 21 | Click | ǃ (alveolar) | ǃ | U+01C3 | heritage |
+| 22 | Click | ǁ (lateral) | ǁ | U+01C1 | possession sphere — heritage |
+| 23 | Vowel | i | ∼‹ʼ | U+223C+U+2039+U+02BC | high front tense |
+| 24 | Vowel | ɪ | ∼‹ | U+223C+U+2039 | high front lax |
+| 25 | Vowel | u | ∼›ʼ | U+223C+U+203A+U+02BC | high back tense |
+| 26 | Vowel | ʊ | ∼› | U+223C+U+203A | high back lax |
+| 27 | Vowel | e | ≈‹ | U+2248+U+2039 | mid front (tense neutralized) |
+| 28 | Vowel | o | ≈› | U+2248+U+203A | mid back (tense neutralized) |
+| 29 | Vowel | a | ≋‹ | U+224B+U+2039 | low front (tense neutralized) |
+| 30 | Vowel | ɑ | ≋› | U+224B+U+203A | low back (tense neutralized) |
+
+### Compositions — seatless cell-forms (plaintext ≤3 chars, ligate on render)
+
+| Form | Glyph | Derivation |
+|---|---|---|
+| ɗ | ⊂ʽ | t-base + ingressive |
+| ɠ | ⋉ʽ | k-base + ingressive |
+| tʼ | ⊂ʼ | t-base + release (`kʼ` = ⋉ʼ, `βʼ` = ∦ʼ; `tʼ` running form) |
+| tɵ | ⊂ø | t-base + fossil suffix |
+| pɵ | ⊃ø | p-base + fossil suffix |
+| ʎɵ | ∽ø | ʎ-base + fossil suffix |
+| ɗɵ | ⊂ʽø | implosive + fossil suffix (at the 3-char cap) |
+| χɵ | ≇ø | χ-base + fossil suffix |
+| ɵ | ø | the fossil mark itself — lives only in `n'eɹɵi?tete` |
+
+### Modifier kit — five marks
+
+| Mark | Code point | On consonants | On vowels |
+|---|---|---|---|
+| `ʼ` | U+02BC | ejective release | tense (high row only) |
+| `ʽ` | U+02BD | ingressive — implosives | unused |
+| `‹` | U+2039 | — | front |
+| `›` | U+203A | — | back |
+| `ː` | U+02D0 | gemination | unused |
+
+### Block architecture
+
+1. **Cell** = one character = one phoneme-unit (plaintext 1–3 chars; ligates on render).
+2. **Block** = 2×2, filled in speech order: top-right → bottom-right → top-left → bottom-left (down first, then right-to-left, at every scale).
+3. **Word** = one or more blocks, right-to-left: stem block read first, grammar block second. Overflow stacks — words are spatially separable (numeral quad-brick tradition, `uβt|`).
+4. **Fixed slots** stay visibly blank; block structure parses before any glyph is read.
+5. **Space = broken thread** — the only interrupt of the continuous ink-line.
+6. **Tense–aspect grid** stays compositional: `k ʒ β` × `a ɸ u`; canon quirk: present-perfect `kɸ` (the hearable closure).
+7. **Fusion** exists only as base+ø inside one cell. Everything else: one phoneme-unit per cell.
+8. **Wave-body law**: friction is the only thing allowed to cut a wave (fricatives); liquids and vowels ride unbroken.
+
+### Transcription reforms
+
+**Applied** (thin-attestation merges — ʃ survives unseated in nekʃa- (why) and eʃt' (silk); the hiss lives in question and silk): `ʃok → ʒok` · `(ani)ðavi → (ani)ɹavi`
+
+**Rejected** (the Council's anatomical re-analysis; overturned on transcription evidence):
+- `v → β` — rejected: dense attestation and the `βɹ`/`vɹ` (far/here) near-minimal pair; the merge would have manufactured homophony in core deictics. `ʋ` keeps its heritage seat.
+- `g → ɠ` — rejected: the observers notated the contrast (`gona` vs `ɠrat`); the transcription is the record. `g`'s seat predates contact — the strangers became its tenants, not its founders.
+
+**Standing rule going forward:** merges require single-attestation evidence. Dense, contrastively transcribed phonemes are data, not artifacts. The transcription is the record; theories bow to it — the guild learned this once, in session, and wrote it down.

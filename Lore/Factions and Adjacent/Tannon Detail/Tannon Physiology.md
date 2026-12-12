@@ -42,7 +42,7 @@ The Tannon evolved from burrowing predatory reptiles within subterranean volcani
 - **Reinforced exoskeletal plating** as a defense against constant environmental hazards.
 - **Multi-spectrum vision** to track prey in dark caves and high-radiation zones.
 - **Digitigrade, power-based locomotion** adapted to varying gravitational intensities.
-- **Cold-blooded endurance metabolism** to conserve energy in resource-scarce conditions.
+- **Ectothermic (cold-blooded) endurance metabolism** adapted to a high-temperature volcanic environment (41–43°C baseline), conserving energy in resource-scarce conditions while leaving them reliant on ambient heat.
 
 As their technology advanced, the Tannon transitioned from **cave-dwelling pack hunters to surface-dominant apex predators**, eventually harnessing gravity manipulation technology to terraform and colonize other asteroids.
 
@@ -50,7 +50,7 @@ As their technology advanced, the Tannon transitioned from **cave-dwelling pack 
 
 #### **1. Pyrthar Gland (Pain Suppression System)**
 
-- Located in the **neck region**, analogous to the **human thyroid**, it releases **analgesic compounds** in response to stress or injury.
+- Located in the **neck region**, analogous to the **human adrenal-endorphin axis**, it releases **analgesic compounds** in response to stress or injury.
 - Allows Tannons to fight through **broken bones, internal bleeding, or ruptured tissue** without immediate realization.
 - Overuse can cause **sensitivity rebound**, known as **"Cold Flesh"**, where pain receptors become hyperactive after prolonged suppression.
 
@@ -70,7 +70,7 @@ As their technology advanced, the Tannon transitioned from **cave-dwelling pack 
 #### **4. Metabolic Adaptations**
 
 - **Extreme Fasting Ability:** Can survive on stored reserves for up to **40 days** in low-exertion states.
-- **Efficient Digestion:** Able to process **raw protein sources, minerals, and metallic compounds** for sustenance.
+- **Efficient Digestion:** Able to process **raw protein sources** for caloric sustenance, as well as **minerals and metallic compounds** for structural carapace mineralization and enzymatic cofactors.
 - **Heat Generation from Metabolism:** Continuous metabolic heat production assists in maintaining functionality in cold environments.
 
 ### **Final Notes**

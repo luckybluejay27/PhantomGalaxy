@@ -27,13 +27,12 @@ The Woven **do not create art** in any traditional sense. Instead, they **"paint
 ## **4. Death and Grief**
 Because The Woven experience all emotions simultaneously, **death is a profound and shattering event for them**.
 
-- When a valued human was lost in a Tannon conflict, The Woven **grieved so intensely that it triggered seismic activity**.
+- When a valued human was lost in a Tannon conflict, The Woven **grieved so intensely that it triggered localized seismic activity (via simultaneous osmotic turgor release and bioelectric contraction across its subterranean network)**.
 - They practice **self-guided therapy** through reconciliation with their other Facets, but emotional outbursts **have been known to cause environmental disturbances**.
 
 ## **5. Communication and Separation**
 The Woven **lack long-range natural communication** between Facets, meaning isolated colonies evolve unique perspectives until reintegration occurs.
 
-- Technology-assisted species can **ping quantum entangled particles** to communicate with The Woven, but this requires specialized tools.
 - Environmental factors can briefly **influence a colony’s “personality”**, though reintegration smooths out most differences.
 
 ## **6. Perception of Other Species**

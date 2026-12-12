@@ -34,8 +34,8 @@
 - **220 GS 124 dGS – The Riots of 124**: Terran civilians blockade Pluto Station, destroying military property in protest of Archon recognition.
 - **221 GS 136 dGS – Bill of Synthetic Rights is passed.**
 - **221 GS 138 dGS – Battle of Regalia**: Large-scale civil war as organics fought their own forces to halt the Archon recognition process.
+- **221 GS 165 dGS – Attack on Pluto Harbor**: Terran dissidents attempt to assassinate Archon Seraphim 3 Vdelta4. The diplomat escapes to Venus.
 - **221 GS 200 dGS – Glassing of Virming 2**: Archon forces glass a dissident planet following major losses.
-- **221 GS 138 dGS – Attack on Pluto Harbor**: Terran dissidents attempt to assassinate Archon Seraphim 3 Vdelta4. The diplomat escapes to Venus.
 
 **227 GS – Ratification of the Two-Sector Federal Charter; Joint Governance Department Founded**
 - The Two-Sector Federal Charter is ratified, creating the Joint Governance Department to administer interfaction legal and transit mechanisms between Terran and Juvian space.
@@ -66,7 +66,7 @@
 **753 GS – Derelict Ships Appear in Outer Juvian Systems**
 - Juvian and Archon forces investigate. An Archon Synth returns severely damaged.
 - **753 GS 002 dGS – Fungal DNA confirmed to be hyper-reactive and alien.**
-- **752 GS 003 dGS – DNA synthesis reveals cell-to-cell electric transmission. Terra begins research.**
+- **753 GS 003 dGS – DNA synthesis reveals cell-to-cell electric transmission. Terra begins research.**
 
 **755** **GS** - **Self Proclaimed Tannons seek to declare official war on Juvia**
 - Terrans surprised by Tannons knowing South Juvian Lingua
@@ -116,7 +116,7 @@
 
 **782 GS 015 dGS – Terra Declassifies Fungal Research (“The Fungus Talks”)**
 - Public call issued to xenobiologists for fungal research collaboration.
-- Triplicate DNA strands with neural-like behavior discovered.
+- Triple-helix nucleic acid (H-DNA) strands with neural-like behavior discovered.
 - Terra seeks international help to develop containment and communication protocols.
 
 **782 GS 064 dGS – The Translation Threshold**

@@ -6,12 +6,12 @@
 | 50%     | 100 | 2,802  | 2.19e7  | 0.073c   | 0.0415          | **52.0**   | 1.14e9       | 0.00759       | 3.8                  | Short-range hops           |
 | 25%     | 50  | 53     | 4.14e5  | 0.00138c | 0.0208          | **103.8**  | 4.29e7       | 0.000286      | 0.143                | Precision adjustments      |
 # Zephyr
-|% Usage|L|CF (×)|v (m/s)|v (×c)|Loss Rate (%/s)|t_fail (s)|Distance (m)|Distance (AU)|Distance (light-sec)|Use Case|
-|---|---|---|---|---|---|---|---|---|---|---|
-|100%|300|5.42e8|4.23e12|14,100c|0.0790|**27.3**|1.15e14|77.0|384,000|Max burst (emergency only)|
-|75%|225|3.5e6|2.73e10|91c|0.0593|**36.4**|9.94e10|0.672|331|Rapid transit|
-|50%|150|23,280|1.816e8|0.606c|0.0395|**54.7**|9.93e8|0.00665|3.31|Local system travel|
-|25%|75|152|1.186e6|0.00396c|0.0198|**109.1**|1.29e8|0.000862|0.43|Precision work|
+| % Usage | L   | CF (×) | v (m/s) | v (×c)   | Loss Rate (%/s) | t_fail (s) | Distance (m) | Distance (AU) | Distance (light-sec) | Use Case                   |
+| ------- | --- | ------ | ------- | -------- | --------------- | ---------- | ------------ | ------------- | -------------------- | -------------------------- |
+| 100%    | 300 | 5.42e8 | 4.23e12 | 14,100c  | 0.0790          | **27.3**   | 1.15e14      | 77.0          | 384,000              | Max burst (emergency only) |
+| 75%     | 225 | 3.5e6  | 2.73e10 | 91c      | 0.0593          | **36.4**   | 9.94e10      | 0.672         | 331                  | Rapid transit              |
+| 50%     | 150 | 23,280 | 1.816e8 | 0.606c   | 0.0395          | **54.7**   | 9.93e8       | 0.00665       | 3.31                 | Local system travel        |
+| 25%     | 75  | 152    | 1.186e6 | 0.00396c | 0.0198          | **109.1**  | 1.29e8       | 0.000862      | 0.43                 | Precision work             |
 # Stratus
 
 | % Usage | L   | CF (×) | v (m/s) | v (×c)   | Loss Rate (%/s) | t_fail (s) | Distance (m) | Distance (AU) | Distance (light-sec) | Use Case                   |

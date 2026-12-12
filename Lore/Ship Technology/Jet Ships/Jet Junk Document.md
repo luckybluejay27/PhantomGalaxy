@@ -68,7 +68,7 @@ Where:
 | | Height | ~2 m | Typical light aircraft |
 | **Mass** | Dry mass | ~1.5 t | Lightweight jet frame |
 | | Wet mass | ~2.0 t | Including fuel/CNT systems |
-| **Power** | Battery bank | 50 kWh | Distributed capacitors |
+| **Power** | HESS Bank | 50 kWh | Asymmetric redox / hybrid ultracapacitors |
 | | Battery mass | ~50 kg | High-density storage |
 | | Propulsion power | 137 kW | ISCD system requirement |
 | | Casimir power | 131.2 kW | 30 pairs × 4.86 J × 900 Hz |
@@ -112,7 +112,7 @@ $$v_{\text{effective}} = \text{Mach 2} \times 1,237.14 = \text{Mach 2,474.28}$$
 
 ---
 
-*Note: Maximum performance rating. Normal operations require significant derating for human safety and structural integrity.*
+*Note: Maximum performance rating. Normal operations require significant derating for human safety and structural integrity.* Effective speed (Mach 2,474) represents apparent metric velocity from spatial contraction; local aerodynamic velocity remains Mach 2.
 
 ---
 
@@ -129,7 +129,7 @@ $$v_{\text{effective}} = \text{Mach 2} \times 1,237.14 = \text{Mach 2,474.28}$$
 | | Height | ~2 m   | Typical light aircraft |
 | Mass | Dry mass | ~1.5 t | Lightweight jet frame |
 | | Wet mass | ~2.0 t | Including fuel/CNT systems |
-| Power | Battery bank | 50 kWh | Distributed capacitors |
+| **Power** | HESS Bank | 50 kWh | Asymmetric redox / hybrid ultracapacitors |
 | | Battery mass | ~50 kg | High-density storage |
 | | Propulsion power | 137 kW | ISCD system requirement |
 | ISCD Geometry | Compression length | 7.5 m  | After safety margins |

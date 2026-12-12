@@ -23,7 +23,7 @@ Terran engineering treats the Del Lupis framework as the resolved bridge between
 
 This sheet assumes that coupling is valid and tracks its mechanical consequences. The unresolved leap is the coupling itself: ordinary Casimir plates do not, by themselves, imply useful spacetime dragging or macroscopic traversal shortening.
 
-## Layer 0 — Reference Mechanics: Coil-Based Casimir-Repulsion Drive
+## Layer 0 — Reference Mechanics: Coil-based Lifshitz-Casimir Repulsive Drive
 
 Layer 0 defines the local actuation mechanism. It separates internal CNT sheet-pair motion from macroscopic brick stroke so the ship-scale compression math does not confuse actuator bookkeeping with corridor compression.
 
@@ -32,7 +32,7 @@ Layer 0 defines the local actuation mechanism. It separates internal CNT sheet-p
 
 | Field               | Value                                      | Notes                                                                         |
 | ------------------- | ------------------------------------------ | ----------------------------------------------------------------------------- |
-| Drive type          | Coil-based Casimir-Repulsion Drive         | ISCD reference actuation mechanism                                            |
+| Drive type          | Coil-based Lifshitz-Casimir Repulsive Drive         | ISCD reference actuation mechanism                                            |
 | Active component    | 1 cm² CNT sheet-pairs                      | Casimir-repulsion surfaces                                                    |
 | Sheet types         | Doped superconducting + undoped CNT sheets | Paired active surfaces                                                        |
 | Brick architecture  | 9.72k pair brick                           | 9,720 CNT sheet-pairs per brick                                               |
@@ -93,12 +93,12 @@ Layer 0 defines the local actuation mechanism. It separates internal CNT sheet-p
 ### Compression Physics
 
 
-| Metric                                | Value                     | Notes                                                                                                                  |
-| ------------------------------------- | ------------------------- | ---------------------------------------------------------------------------------------------------------------------- |
-| Internal actuation ratio              | 1:600                     | CNT pair/brick internal actuation ratio                                                                                |
-| Internal crunch fraction              | ~0.16%                    | Internal actuator effect; do not use as ship-scale TCR_stage by itself                                                 |
-| Ship-scale compression driver         | Net brick physical stroke | 1.53 m radial boundary motion determines Rmin/Rmax after subtracting brick unit height and required clearance          |
-| Spatial contraction per radial meter  | 0.07631 m/m               | Realspace corridor radius contracts by \(76.31\text{ mm}\) for every physical meter of radius during a ring stage compression (Ship Total... p. 29). |
+| Metric                               | Value                     | Notes                                                                                                                                                |
+| ------------------------------------ | ------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Internal actuation ratio             | 1:600                     | CNT pair/brick internal actuation ratio                                                                                                              |
+| Internal crunch fraction             | ~0.16%                    | Internal actuator effect; do not use as ship-scale TCR_stage by itself                                                                               |
+| Ship-scale compression driver        | Net brick physical stroke | 1.53 m radial boundary motion determines Rmin/Rmax after subtracting brick unit height and required clearance                                        |
+| Spatial contraction per radial meter | 0.07631 m/m               | Realspace corridor radius contracts by \(76.31\text{ mm}\) for every physical meter of radius during a ring stage compression (Ship Total... p. 29). |
 
 
 ### Thermal and Material Specs

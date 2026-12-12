@@ -39,7 +39,7 @@
 
 ### ISCD Compression Performance
 
-Performance is recorded under the Guild standard Layer 1 compression-comparison method. Effective speed is calculated from the authorized orbital reference velocity of **7,800 m/s** multiplied by the listed total compression factor.
+Performance is recorded under the Guild standard Layer 1 compression-comparison method. Effective speed is calculated from the authorized orbital reference velocity of **7,800 m/s** multiplied by the listed total compression factor. Effective speed represents apparent coordinate velocity via metric contraction, while local realspace velocity remains 7,800 m/s.
 
 |Metric|Value|
 |---|---|
@@ -89,7 +89,7 @@ Performance is recorded under the Guild standard Layer 1 compression-comparison 
 
 ### ISCD Compression Performance
 
-Performance is recorded under the Guild standard Layer 1 compression-comparison method. Effective speed is calculated from the authorized orbital reference velocity of **7,800 m/s** multiplied by the listed total compression factor.
+Performance is recorded under the Guild standard Layer 1 compression-comparison method. Effective speed is calculated from the authorized orbital reference velocity of **7,800 m/s** multiplied by the listed total compression factor. Effective speed represents apparent coordinate velocity via metric contraction, while local realspace velocity remains 7,800 m/s.
 
 |Metric|Value|
 |---|---|
@@ -112,33 +112,33 @@ Performance is recorded under the Guild standard Layer 1 compression-comparison 
 
 ### Stratus Detail
 
-|Category|Metric|Value|Notes|
-|---|---|---|---|
-|**Ship Dimensions**|Minimum length|260 m||
-||Estimated outer diameter|~58.0 m|Derived scaling|
-||Effective usable internal volume|~185,000 m³|Derived scaling|
-|**Mass**|Dry mass|~38.0 kt|Derived (includes 14.9 kt rings)|
-||Baseline wet mass|~38.3 kt|Plus people + stores + cargo|
-|**Power**|Battery bank|40 MWh|Scaled from Zephyr|
-||Battery mass|114.2 t|Scaled from Zephyr|
-|**Consumables**|Water reserve|24 t|Scaled for 40-60 crew|
-||Uranium feedstock|120 t|Scaled|
-|**VTOL**|VTOL complement|6|Scaled|
-||VTOL dry mass|24 t total|Scaled|
-|**ISCD Geometry**|Coil length|76 m|From Ship Total.md|
-||Ring count|400|Stratus class|
-||Rmax (ISCD radius)|20.05 m|Derived from brick circumference|
-||Rmin|19.04 m|Rmax - brick net stroke (1.01 m)|
-||Ringframe/Struts thickness|+0.3 m|Canvas Section 4|
-||Crawl space (radial)|+2 m|Thermal Management Lading|
-||Hull thickness|+6.65 m|Derived (29.0 m - 22.35 m)|
-||**Total radius (center → exterior)**|**29.0 m**|Derived Stratus outer radius|
-|**Compression**|TCR_stage|0.94963|Rmin/Rmax|
-||Compression factor|9.53e8×|1/TCR_total|
+| Category            | Metric                               | Value       | Notes                            |
+| ------------------- | ------------------------------------ | ----------- | -------------------------------- |
+| **Ship Dimensions** | Minimum length                       | 260 m       |                                  |
+|                     | Estimated outer diameter             | ~58.0 m     | Derived scaling                  |
+|                     | Effective usable internal volume     | ~185,000 m³ | Derived scaling                  |
+| **Mass**            | Dry mass                             | ~38.0 kt    | Derived (includes 14.9 kt rings) |
+|                     | Baseline wet mass                    | ~38.3 kt    | Plus people + stores + cargo     |
+| **Power**           | Battery bank                         | 40 MWh      | Scaled from Zephyr               |
+|                     | Battery mass                         | 114.2 t     | Scaled from Zephyr               |
+| **Consumables**     | Water reserve                        | 24 t        | Scaled for 40-60 crew            |
+|                     | Uranium feedstock                    | 120 t       | Scaled                           |
+| **VTOL**            | VTOL complement                      | 6           | Scaled                           |
+|                     | VTOL dry mass                        | 24 t total  | Scaled                           |
+| **ISCD Geometry**   | Coil length                          | 76 m        | From Ship Total.md               |
+|                     | Ring count                           | 400         | Stratus class                    |
+|                     | Rmax (ISCD radius)                   | 20.05 m     | Derived from brick circumference |
+|                     | Rmin                                 | 19.04 m     | Rmax - brick net stroke (1.01 m) |
+|                     | Ringframe/Struts thickness           | +0.3 m      | Canvas Section 4                 |
+|                     | Crawl space (radial)                 | +2 m        | Thermal Management Lading        |
+|                     | Hull thickness                       | +6.65 m     | Derived (29.0 m - 22.35 m)       |
+|                     | **Total radius (center → exterior)** | **29.0 m**  | Derived Stratus outer radius     |
+| **Compression**     | TCR_stage                            | 0.94963     | Rmin/Rmax                        |
+|                     | Compression factor                   | 9.53e8×     | 1/TCR_total                      |
 
 ### ISCD Compression Performance
 
-Performance is recorded under the Guild standard Layer 1 compression-comparison method. Effective speed is calculated from the authorized orbital reference velocity of **7,800 m/s** multiplied by the listed total compression factor.
+Performance is recorded under the Guild standard Layer 1 compression-comparison method. Effective speed is calculated from the authorized orbital reference velocity of **7,800 m/s** multiplied by the listed total compression factor. Effective speed represents apparent coordinate velocity via metric contraction, while local realspace velocity remains 7,800 m/s.
 
 |Metric|Value|
 |---|---|
@@ -189,7 +189,7 @@ Performance is recorded under the Guild standard Layer 1 compression-comparison 
 ---
 ### ISCD Compression Performance
 
-Performance is recorded under the Guild standard Layer 1 compression-comparison method. Effective speed is calculated from the authorized orbital reference velocity of **7,800 m/s** multiplied by the listed total compression factor.
+Performance is recorded under the Guild standard Layer 1 compression-comparison method. Effective speed is calculated from the authorized orbital reference velocity of **7,800 m/s** multiplied by the listed total compression factor. Effective speed represents apparent coordinate velocity via metric contraction, while local realspace velocity remains 7,800 m/s.
 
 | Metric | Value |
 | :--- | :--- |
@@ -241,7 +241,7 @@ Performance is recorded under the Guild standard Layer 1 compression-comparison 
 
 ### ISCD Compression Performance
 
-Performance is recorded under the Guild standard Layer 1 compression-comparison method. Effective speed is calculated from the authorized orbital reference velocity of **7,800 m/s** multiplied by the listed total compression factor.
+Performance is recorded under the Guild standard Layer 1 compression-comparison method. Effective speed is calculated from the authorized orbital reference velocity of **7,800 m/s** multiplied by the listed total compression factor. Effective speed represents apparent coordinate velocity via metric contraction, while local realspace velocity remains 7,800 m/s.
 
 
 | Metric                           | Value           |

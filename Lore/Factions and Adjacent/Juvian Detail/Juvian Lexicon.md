@@ -1,4 +1,4 @@
-## Morphological & Affix Rules
+# Morphological & Affix Rules
 
 ### 1. Parenthetical Affix Notation `(prefix)`
 
@@ -33,7 +33,7 @@ _(Note: Traditional standalone referential primes like I, YOU, THIS, and OTHER d
 | SOMEONE / PERSON                                   | kɸ                           |            | Substantive (Juvian: Person)                            |
 | SOMETHING / THING                                  | noq                          |            | Substantive                                             |
 | PEOPLE                                             | ʒɸesoq                       |            | Substantive                                             |
-| BODY / SHELL                                       | soq                          |            | Substantive (Root for all `Shel(pronoun)` conjugations) |
+| BODY / SHELL                                       | soq                          |            | Substantive (Root for all `Shell(pronoun)` conjugations) |
 | **Relational Substantives**                        |                              |            |                                                         |
 | KIND / TYPE                                        | taʒ                          |            | Relational Substantive (Type)                           |
 | PART                                               | i?                           |            | Relational Substantive                                  |
@@ -71,7 +71,7 @@ _(Note: Traditional standalone referential primes like I, YOU, THIS, and OTHER d
 | THERE IS / EXIST                                   | luβ(i)                       |            | Existence                                               |
 | HAVE                                               | oriʔɸi                       |            | Possession (To have; also `kiɹkɸ` to hold/take)         |
 | BE (SOMEONE/SOMETHING)                             | liβ                          |            | Specification (To be)                                   |
-| (NOT)SAME                                          | (Ani)ðavi                    |            |                                                         |
+| (NOT)SAME                                          | (Ani)ɹavi                    |            |                                                         |
 | **Life and Death**                                 |                              |            |                                                         |
 | LIVE                                               | aβ?ɸ                         |            | Life (To live)                                          |
 | DIE                                                | ?uɸ                          |            | Death (To die)                                          |
@@ -221,7 +221,7 @@ _(Note: Traditional standalone referential primes like I, YOU, THIS, and OTHER d
 | Plant                  | ɸik                          |            | Subterranean bioluminescent flora                          |
 | Poison                 | veɹ                          |            | Environmental toxicity                                     |
 | Power Plant            | ɹaʒetet                      |            | Energy creation building                                   |
-| Pressure               | poβt'                        |            | Hemolymph/Pneumatic muscle force                           |
+| Pressure               | poβt'                        |            | Hemolymph/Hydraulic muscle force                           |
 | Radiative              | eqʊʔk                        |            |                                                            |
 | Radio Static Hurt      | ugɹok                        |            |                                                            |
 | Red                    | ?βʒɹk                        |            | Warning/warning-state color                                |
@@ -337,3 +337,8 @@ _(Note: Traditional standalone referential primes like I, YOU, THIS, and OTHER d
 | To yawn / vent         | vʒ-t'ɪsɸ                     |            | Vent (out-blow / pressure release)                         |
 | To yearn / hope        | vaqʒ-ɹiβ                     |            | Yearn (soon-want)                                          |
 | To be responsible      | liβ-χatqo                    |            |                                                            |
+
+
+## Lexical notes
+
+- **kɸ** (SOMEONE/PERSON): homophonous with the present-perfect tense suffix `kɸ`. Coincidence of the thin-attestation era; the Council reviewed it and declined to reform — the perfect and the person share a word, and Juvian grammarians find this quietly funny.

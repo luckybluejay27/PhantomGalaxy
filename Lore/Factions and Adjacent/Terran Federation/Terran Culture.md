@@ -60,4 +60,4 @@ To be Terran is to **adapt, build, and push forward**. Stagnation is failure, an
 ---
 # Calendar
 
-- 364-day year, with 1 adjustment day for calendar alignment. - 13 months of 28 days. - 36-hour days; 36-minute hours; 36-second minutes
+- 364-day year, with 1 adjustment day for calendar alignment. - 13 months of 28 days. - 36-hour days; 36-minute hours; 36-second minutes (Standardized Metric-Terran Time)

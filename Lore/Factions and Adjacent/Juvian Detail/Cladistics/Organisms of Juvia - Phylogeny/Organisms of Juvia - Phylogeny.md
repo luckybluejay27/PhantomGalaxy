@@ -59,7 +59,7 @@ Pirutet lineages typically exhibit:
 
 ## Woqutet
 
-Woqutet are organsims defined by **non‑carbon‑dominant molecular substrates**.
+Woqutet are organisms defined by **non‑carbon‑dominant molecular substrates**.
 
 Organisms classified under Woqutet utilize alternative structural chemistries—most commonly silicate or lattice‑based frameworks—while still exhibiting metabolism, growth, and lineage continuity. Energy acquisition is environmental, and reproduction or persistence may occur through accretion, crystallization, or gradual lattice propagation rather than discrete generational cycles.
 

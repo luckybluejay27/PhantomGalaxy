@@ -33,7 +33,7 @@ The Woven do not structure their thoughts in words, syntax, or grammar. Instead,
 - Over time, this results in an **overlay effect**, where the colony subtly influences speech patterns and mannerisms, creating a linguistic hybrid between host and colony.
 - In cases of **long-term integration**, hosts develop a distinct speech pattern, often **combining layered perspectives into their manner of speaking** (e.g., indirect phrasing, abstract metaphor, multi-perspective speech).
 
-### **2. Bitwise Spore Transmission**
+### **2. Bitwise Spore Transmission (Terran Linguistic Gloss)**
 - While hosts provide direct spoken communication, The Woven have an external method of transferring concepts via **airborne bioelectric spores**.
 - This method **fractures meaning**, distributing thoughts in a manner similar to **light through a diamond**—one concept can be understood in multiple ways depending on how it is perceived.
 - This transmission **does not carry structured words**, but rather **sensory impressions, memories, and feelings**—making it difficult for non-integrated beings to interpret.

@@ -54,7 +54,7 @@ Each city breathes through its **pressure grid**, a network of geothermal pumps 
 
 ---
 
-## Juvian Kvlek - an analog transistor
+## Juvian Kvlek - a multi-valued analog memristor / resonant threshold gate
 
 ### 1. Resonant Core (OSC)
 - High‑Q crystalline oscillator providing a stable reference waveform

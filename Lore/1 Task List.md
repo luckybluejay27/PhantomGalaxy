@@ -25,13 +25,13 @@
   - [x] Power Generation & Conditioning
   - [x] Reactor Sizing & Mass Fraction (Scale for ISCD draw and FPD demands)
   - [x] Battery Banking
-  - [x] Thermal Architecture (Detail stratified isolation: low-grade FC-72 vs. high-grade Lithium)
+  - [x] Thermal Architecture (Detail stratified isolation: low-grade PFPE vs. high-grade Lithium)
   - [x] Replace all instances of 7GW to 0.7GW
-  - [x] Create New Segment for Internal Heat Management (FC-72 Microchannel Loops)
+  - [x] Create New Segment for Internal Heat Management (PFPE Microchannel Loops)
 - [ ] Ship Propulsion Systems
-  - [ ] Delete FPD (Fission Pulse Drive) to focus on grand MPD (Magnetic Pinch Drive) and research efficacy
+  - [ ] Delete FPD (Fission Pulse Drive) to focus on grand MPD (Magneto-Inertial Salt-Slurry Drive) and research efficacy
   - [ ] Realspace Propulsion (Trim Thrusters)
-  - [ ] Magnetic Pinch Drives
+  - [ ] Magneto-Inertial Salt-Slurry Drives
   - [ ] Delete Hybrid cores from all locations
   - [ ] Fissile Compartments
   - [ ] Internal Transport
