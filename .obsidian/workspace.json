@@ -37,7 +37,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Lore/Factions and Adjacent/Terran Federation/Terran Government.md",
+                "file": "Drafts/draft.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -52,7 +52,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Terran Government"
+              "title": "draft"
             }
           }
         ],
@@ -92,7 +92,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Lore/Ship Technology/Star Ships/Ship Energy Architecture.md",
+                "file": "Lore/Ship Technology/Shipspace Communication and Navigation.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -107,10 +107,11 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Ship Energy Architecture"
+              "title": "Shipspace Communication and Navigation"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -144,7 +145,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "population",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -241,13 +242,15 @@
       "switcher:Open quick switcher": false
     }
   },
-  "active": "674b5f9f91f3b9eb",
+  "active": "0919a555b523e34f",
   "lastOpenFiles": [
-    "Lore/Factions and Adjacent/Juvian Detail/Juvian Lexicon.md",
+    "Lore/Ship Technology/Shipspace Communication and Navigation.md",
     "Lore/Ship Technology/Star Ships/Ship Energy Architecture.md",
+    "Drafts/draft.md",
+    "Lore/Factions and Adjacent/Terran Federation/Terran Government.md",
+    "Lore/Factions and Adjacent/Juvian Detail/Juvian Lexicon.md",
     "file:/home/aijantine/Downloads/Respond.md",
     "Lore/Ship Technology/Star Ships/Ship Detail - List of Ships.md",
-    "Lore/Factions and Adjacent/Terran Federation/Terran Government.md",
     "Lore/1 Task List.md",
     "Lore/Factions and Adjacent/Terran Federation/Engineering/Digital Culture.md",
     "Lore/Factions and Adjacent/Terran Federation/Engineering",
@@ -263,11 +266,9 @@
     "Lore/Ship Technology/Shipspace Communication and Navigation.md.bak-v32",
     "Drafts/EMC COre.md",
     "Lore/Factions and Adjacent/Terran Federation/Terran Culture.md",
-    "Lore/Ship Technology/Shipspace Communication and Navigation.md",
     "Lore/Ship Technology/Star Ships/Ship Speed Lookup Table.md",
     "Lore/Ship Technology/Star Ships/ISCD Compression Ratios.md",
     "file:/home/aijantine/Documents/Phantom Galaxy/PhantomGalaxy/README.md",
-    "Drafts/draft.md",
     "Lore/Ship Technology/Jet Ships/Jet Junk Document.md",
     "Lore/Ship Technology/Star Ships/Ship Materials Average Lading.md",
     "Lore/Ship Technology/Star Ships/Ship Propulsions.md",
